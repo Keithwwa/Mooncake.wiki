@@ -5,25 +5,31 @@ ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md
 Mooncake EP
 
 ## 重复内容
-doc/en/architecture.md vs docs/source/design/architecture.md 
-doc/en/build.md vs
-doc/en/error-code.md vs 
-doc/en/lmcache-integration.md vs
-doc/en/lmcacheV1-deployment.md vs
-doc/en/lmdeploy-integration-v0.9.mdv vs
-doc/en/mooncake-store.md vs
-doc/en/p2p-store.md vs
-doc/en/sglang-benchmark-results-v1.md vs docs/source/performance/sglang-benchmark-results-v1.md
-doc/en/sglang-hicache-benchmark-results-v1.md vs 
-doc/en/sglang-integration-v1.md vs
-doc/en/transfer-engine-python.md vs
-doc/en/transfer-engine.md vs
-doc/en/troubleshooting.md vs
-doc/en/vllm-benchmark-results-v1.md vs
-doc/en/vllm-benchmark-results-v0.2.md vs
-doc/en/vllm-integration-v0.2.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v0.2.md
-doc/en/vllm-integration-v1.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v1.md
-doc/en/transfer-engine-bench-tuning.md vs Example: Transfer Engine/Transfer Engine Bench
+1. doc/en/architecture.md vs docs/source/design/architecture.md 
+1. doc/en/build.md vs docs/source/getting_started/build.md
+1. doc/en/error-code.md vs docs/source/troubleshooting/error-code.md
+1. doc/en/lmcache-integration.md vs docs/source/getting_started/examples/lmcache-integration.md
+1. doc/en/lmcacheV1-deployment.md vs docs/source/getting_started/examples/vllm-integration/vllmv1-lmcache-integration.md
+1. doc/en/lmdeploy-integration-v0.9.mdv vs docs/source/getting_started/examples/lmdeploy-integration-v0.9.md
+1. doc/en/mooncake-store.md vs docs/source/design/mooncake-store.md
+1. doc/en/p2p-store.md vs docs/source/design/p2p-store.md
+1. doc/en/sglang-benchmark-results-v1.md vs docs/source/performance/sglang-benchmark-results-v1.md
+1. doc/en/sglang-hicache-benchmark-results-v1.md vs docs/source/performance/sglang-hicache-benchmark-results-v1.md
+1. doc/en/sglang-integration-v1.md vs docs/source/getting_started/examples/sglang-integration/hicache-integration-v1.md
+1. doc/en/transfer-engine-python.md vs docs/source/python-api-reference/transfer-engine.md
+1. doc/en/transfer-engine.md vs docs/source/design/transfer-engine.md
+1. doc/en/troubleshooting.md vs docs/source/troubleshooting/troubleshooting.md
+1. doc/en/vllm-benchmark-results-v1.md vs docs/source/performance/vllm-benchmark-results-v1.md
+1. doc/en/vllm-benchmark-results-v0.2.md vs docs/source/performance/vllm-benchmark-results-v0.2.md
+1. doc/en/vllm-integration-v0.2.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v0.2.md
+1. doc/en/vllm-integration-v1.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v1.md
+1. doc/en/transfer-engine-bench-tuning.md vs docs/source/design/transfer-engine.md Transfer Engine Bench
+
+## 建议解决方案
+1. 将ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md放在Design document/Transfer Engine路径下，同时不在资料中体现ascend_transport.md
+2. 将Mooncake EP放在Design document路径下，
+3. doc/en/transfer-engine-bench-tuning.md与docs/source/design/transfer-engine.md内容多有重复，建议删除
+4. 其余均删除
 
 # docs现有结构
 ```mermaid
@@ -77,9 +83,5 @@ graph LR
     %% Deployment 一级目录
     G --> G1["Mooncake Store Deployment Guide"]:::item
 
-    %% 样式定义
-    classDef root fill:#f0f8ff,stroke:#2c3e50,stroke-width:2px,font-weight:bold;
-    classDef group fill:#e8f4f8,stroke:#3498db,stroke-width:1px,font-weight:500;
-    classDef item fill:#f8f9fa,stroke:#bdc3c7,stroke-width:1px;
 
 
