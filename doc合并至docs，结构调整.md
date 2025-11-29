@@ -1,3 +1,30 @@
+# doc现有结构
+## 传输组件
+ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md
+## Design document
+Mooncake EP
+
+## 重复内容
+doc/en/architecture.md vs docs/source/design/architecture.md 
+doc/en/build.md vs
+doc/en/error-code.md vs 
+doc/en/lmcache-integration.md vs
+doc/en/lmcacheV1-deployment.md vs
+doc/en/lmdeploy-integration-v0.9.mdv vs
+doc/en/mooncake-store.md vs
+doc/en/p2p-store.md vs
+doc/en/sglang-benchmark-results-v1.md vs docs/source/performance/sglang-benchmark-results-v1.md
+doc/en/sglang-hicache-benchmark-results-v1.md vs 
+doc/en/sglang-integration-v1.md vs
+doc/en/transfer-engine-python.md vs
+doc/en/transfer-engine.md vs
+doc/en/troubleshooting.md vs
+doc/en/vllm-benchmark-results-v1.md vs
+doc/en/vllm-benchmark-results-v0.2.md vs
+doc/en/vllm-integration-v0.2.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v0.2.md
+doc/en/vllm-integration-v1.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v1.md
+doc/en/transfer-engine-bench-tuning.md vs Example: Transfer Engine/Transfer Engine Bench
+
 # docs现有结构
 ```mermaid
 graph LR
@@ -56,29 +83,3 @@ graph LR
     classDef item fill:#f8f9fa,stroke:#bdc3c7,stroke-width:1px;
 
 
-# doc现有结构
-传输组件：ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md
-Design document: Mooncake EP
-
- 
-
-重复内容：
-doc/en/architecture.md vs docs/source/design/architecture.md 
-doc/en/build.md vs
-doc/en/error-code.md vs 
-doc/en/lmcache-integration.md vs
-doc/en/lmcacheV1-deployment.md vs
-doc/en/lmdeploy-integration-v0.9.mdv vs
-doc/en/mooncake-store.md vs
-doc/en/p2p-store.md vs
-doc/en/sglang-benchmark-results-v1.md vs docs/source/performance/sglang-benchmark-results-v1.md
-doc/en/sglang-hicache-benchmark-results-v1.md vs 
-doc/en/sglang-integration-v1.md vs
-doc/en/transfer-engine-python.md vs
-doc/en/transfer-engine.md vs
-doc/en/troubleshooting.md vs
-doc/en/vllm-benchmark-results-v1.md vs
-doc/en/vllm-benchmark-results-v0.2.md vs
-doc/en/vllm-integration-v0.2.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v0.2.md
-doc/en/vllm-integration-v1.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v1.md
-doc/en/transfer-engine-bench-tuning.md vs Example: Transfer Engine/Transfer Engine Bench
