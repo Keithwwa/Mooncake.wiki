@@ -51,14 +51,15 @@ graph LR
     G --> G1["Mooncake Store Deployment Guide"]:::item
 
     %% 样式定义
-    classDef root fill:#f0f8ff,stroke:#2c3e50,stroke-width:2px,font-weight:bold
-    classDef group fill:#e8f4f8,stroke:#3498db,stroke-width:1px,font-weight:500
-    classDef item fill:#f8f9fa,stroke:#bdc3c7,stroke-width:1px
+    classDef root fill:#f0f8ff,stroke:#2c3e50,stroke-width:2px,font-weight:bold;
+    classDef group fill:#e8f4f8,stroke:#3498db,stroke-width:1px,font-weight:500;
+    classDef item fill:#f8f9fa,stroke:#bdc3c7,stroke-width:1px;
+
 
 # doc现有结构
 传输组件：ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md
 Design document: Mooncake EP
-?: doc/en/transfer-engine-bench-tuning.md
+
  
 
 重复内容：
@@ -80,3 +81,4 @@ doc/en/vllm-benchmark-results-v1.md vs
 doc/en/vllm-benchmark-results-v0.2.md vs
 doc/en/vllm-integration-v0.2.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v0.2.md
 doc/en/vllm-integration-v1.md vs docs/source/getting_started/examples/vllm-integration/vllm-integration-v1.md
+doc/en/transfer-engine-bench-tuning.md vs Example: Transfer Engine/Transfer Engine Bench
