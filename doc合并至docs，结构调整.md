@@ -26,10 +26,12 @@ Mooncake EP
 1. doc/en/transfer-engine-bench-tuning.md vs docs/source/design/transfer-engine.md Transfer Engine Bench
 
 ## 建议解决方案
-1. 将ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md放在Design document/Transfer Engine路径下，同时不在资料中体现ascend_transport.md
+1. 将ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md transfer-engine-bench-tuning.md 放在Design document/Transfer Engine路径下，
 2. 将Mooncake EP放在Design document路径下，
-3. doc/en/transfer-engine-bench-tuning.md与docs/source/design/transfer-engine.md内容多有重复，建议删除
+3. 将doc/cn 暂时挪到 docs/source/cn下
 4. 其余均删除
+5. AI分析差异点：
+duild 是内容变更，确认更新时间。
 
 # docs现有结构
 ```mermaid
