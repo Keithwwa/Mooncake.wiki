@@ -29,7 +29,7 @@ https://github.com/kvcache-ai/Mooncake/commit/20829bc4f45efb913d2d2cb6040244d397
 
 3.mooncake-store.md
 3.1. 11月后新增内容均只在docs
-3.2. Builtin Metadata Server,在 docs补充
+3.2. Builtin Metadata Server、#### Persistent Storage Space Configuration 在 docs补充
 
 4. troubleshotting.md
 4.1 Recommended Troubleshooting Directions 补充
