@@ -25,15 +25,7 @@ Note: "By default, the use of etcd service is off. To use etcd service in transf
 https://github.com/kvcache-ai/Mooncake/commit/20829bc4f45efb913d2d2cb6040244d397563cb0  遗漏修改docs
 
 2.2 environment variables missing，需要修改
-MC_LOG_DIR Specify the directory path for log redirection files. If invalid, log to stderr instead.
-MC_REDIS_PASSWORD The password for Redis storage plugin, only takes effect when Redis is specified as the metadata server. If not set, no authentication will be attempted to log in to the Redis.
-MC_REDIS_DB_INDEX The database index for Redis storage plugin, must be an integer between 0 and 255. Only takes effect when Redis is specified as the metadata server. If not set or invalid, the default value is 0.
-MC_FRAGMENT_RATIO  In RdmaTransport::submitTransferTask, if the last data piece after division is ≤ 1/MC_FRAGMENT_RATIO of the block size, it merges with the previous block to reduce overhead. The default value is 4
-MC_ENABLE_DEST_DEVICE_AFFINITY Enable device affinity for RDMA performance optimization. When enabled, Transfer Engine will prioritize communication with remote NICs that have the same name as local NICs to reduce QP count and improve network performance in rail-optimized topologies. The default value is false
-MC_FORCE_MNNVL Force to use Multi-Node NVLink as the active transport regardless whether RDMA devices are installed.
-MC_FORCE_TCP Force to use TCP as the active transport regardless whether RDMA devices are installed.
-MC_MIN_PRC_PORT Specifies the minimum port number for RPC service. The default value is 15000.
-MC_MAX_PRC_PORT Specifies the maximum port number for RPC service. The default value is 17000.
+完整复制 Advanced Runtime Options 到docs
 
 3.mooncake-store.md
 3.1. 11月后新增内容均只在docs
