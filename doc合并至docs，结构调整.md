@@ -4,6 +4,50 @@ ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md
 ## Design document
 Mooncake EP
 
+## AI结果检查
+1. build
+1.1 PyPI Package Installation Section (lines 5-20 in doc/en)  docs内容更简洁清晰，不需要修改
+
+https://github.com/kvcache-ai/Mooncake/commit/fab657022e35de0c80e0fc454bc95665b0108c4d 遗漏修改:docs/source/getting_started/build.md
+1.2 Moore Mthreads GPUDirect Support (lines 109-115 in doc/en) ，需要修改
+Section 3 about installing Moore Mthreads GPUDirect support module
+Instructions for installing MUSA
+Instructions for installing mthreads-peermem
+Configuration of LIBRARY_PATH and LD_LIBRARY_PATH for MUSA libraries
+1.3 Advanced Compile Option (line 166 in doc/en)，需要修改
+Missing option: -DUSE_MUSA=[ON|OFF]: Enable Moore Threads GPUDirect RDMA
+1.4 cmake 版本，需要修改
+https://github.com/kvcache-ai/Mooncake/commit/20829bc4f45efb913d2d2cb6040244d397563cb0 遗漏修改docs
+
+2. transfer-engin
+2.1 etcd Service Default Status Note (line 100 in doc/en)，需要修改
+Note: "By default, the use of etcd service is off. To use etcd service in transfer engine, in mooncake-common/common.cmake, change the switch of USE_ETCD from OFF to ON."
+https://github.com/kvcache-ai/Mooncake/commit/20829bc4f45efb913d2d2cb6040244d397563cb0  遗漏修改docs
+
+2.2 environment variables missing，需要修改
+MC_LOG_DIR Specify the directory path for log redirection files. If invalid, log to stderr instead.
+MC_REDIS_PASSWORD The password for Redis storage plugin, only takes effect when Redis is specified as the metadata server. If not set, no authentication will be attempted to log in to the Redis.
+MC_REDIS_DB_INDEX The database index for Redis storage plugin, must be an integer between 0 and 255. Only takes effect when Redis is specified as the metadata server. If not set or invalid, the default value is 0.
+MC_FRAGMENT_RATIO  In RdmaTransport::submitTransferTask, if the last data piece after division is ≤ 1/MC_FRAGMENT_RATIO of the block size, it merges with the previous block to reduce overhead. The default value is 4
+MC_ENABLE_DEST_DEVICE_AFFINITY Enable device affinity for RDMA performance optimization. When enabled, Transfer Engine will prioritize communication with remote NICs that have the same name as local NICs to reduce QP count and improve network performance in rail-optimized topologies. The default value is false
+MC_FORCE_MNNVL Force to use Multi-Node NVLink as the active transport regardless whether RDMA devices are installed.
+MC_FORCE_TCP Force to use TCP as the active transport regardless whether RDMA devices are installed.
+MC_MIN_PRC_PORT Specifies the minimum port number for RPC service. The default value is 15000.
+MC_MAX_PRC_PORT Specifies the maximum port number for RPC service. The default value is 17000.
+
+3.mooncake-store.md
+3.1. 11月后新增内容均只在docs
+3.2. Builtin Metadata Server,在 docs补充
+
+4. troubleshotting.md
+4.1 Recommended Troubleshooting Directions 补充
+If the error Failed to create QP: Cannot allocate memory is displayed, it typically caused by too many QP have been created, reaching the driver limit. You can use rdma resource to trace how many QP is created. One possible way to resolve this issue:
+Update Mooncake to version v0.3.5 or later
+Set the environment variable MC_ENABLE_DEST_DEVICE_AFFINITY=1 before starting the application
+4.2 SGLang Common Questions 补充
+
+
+
 ## 重复内容
 1. doc/en/architecture.md vs docs/source/design/architecture.md 
 1. doc/en/build.md vs docs/source/getting_started/build.md
@@ -28,10 +72,8 @@ Mooncake EP
 ## 建议解决方案
 1. 将ascend_direct_transport.md ascend_transport.md heterogeneous_ascend.md transfer-engine-bench-tuning.md 放在Design document/Transfer Engine路径下，
 2. 将Mooncake EP放在Design document路径下，
-3. 将doc/cn 暂时挪到 docs/source/cn下
-4. 其余均删除
-5. AI分析差异点：
-duild 是内容变更，确认更新时间。
+
+
 
 # docs现有结构
 ```mermaid
